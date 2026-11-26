@@ -1,0 +1,30 @@
+{
+  "events": [
+    {
+      "id": "niceto-2026-12-05",
+      "title": "Nombre de la banda",
+      "subtitle": "+ banda soporte",
+      "image": "https://ejemplo.com/flyer.jpg",
+      "venue": "Niceto Club",
+      "address": "Niceto Vega 5510, Palermo",
+      "lat": -34.5866,
+      "lng": -58.4390,
+      "start": "2026-12-05T21:00",
+      "end": "2026-12-06T00:30",
+      "price_min": 18000,
+      "price_max": 25000,
+      "currency": "ARS",
+      "free": false,
+      "ticket_url": "https://link-de-compra"
+    },
+    {
+      "id": "parque-2026-12-07",
+      "title": "Festival gratuito",
+      "venue": "Parque Centenario",
+      "address": "Av. Leopoldo Marechal, Caballito",
+      "start": "2026-12-07T16:00",
+      "end": "2026-12-07T21:00",
+      "free": true
+    }
+  ]
+}

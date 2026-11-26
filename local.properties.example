@@ -1,0 +1,11 @@
+# Copiá este archivo como local.properties y completá tus claves.
+# (Android Studio agrega solo la línea sdk.dir=...)
+
+# Obligatoria para ver el mapa: Google Cloud > "Maps SDK for Android"
+MAPS_API_KEY=
+
+# Opcional: URL de tu feed JSON de eventos (ver eventos-ejemplo.json)
+FEED_URL=
+
+# Opcional: clave gratuita de https://developer.ticketmaster.com
+TM_API_KEY=
